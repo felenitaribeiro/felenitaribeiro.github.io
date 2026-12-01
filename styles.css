@@ -650,6 +650,14 @@ nav li a:hover{
     padding: 1% 0%;
 }
 
+.news-image {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
 .news-project-tag {
     margin-top: 15px;
     padding-top: 15px;
